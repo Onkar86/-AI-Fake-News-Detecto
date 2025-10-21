@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #__next { height: 100%; }
+
+/* Simple focus ring */
+*:focus-visible { outline: 2px solid #60a5fa; outline-offset: 2px; }
